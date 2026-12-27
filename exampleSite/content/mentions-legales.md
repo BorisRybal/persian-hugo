@@ -12,7 +12,7 @@ menu:
 
 - **Société** : Boris Rybaltchenko Architecture Vivante (BRAV), SASU au capital de 1 000 €
 - **Siège social** : 198 rue Marcadet, 75018 Paris
-- **Immatriculation** : RCS Paris 898 427 570
+- **Immatriculation** : Registre national des entreprises et RCS Paris, n° 898 427 570
 - **SIRET** : 898 427 570 00012
 - **TVA intracommunautaire** : FR79 898427570
 - **Téléphone** : 06 60 94 60 64
@@ -21,9 +21,10 @@ menu:
 
 ## Profession réglementée
 
-Société d'architecture inscrite au tableau de l'Ordre des architectes d'Île-de-France sous le numéro national S21968.
-
-L'exercice de la profession est régi notamment par la loi n° 77-2 du 3 janvier 1977 sur l'architecture et par le décret n° 80-217 du 20 mars 1980 portant code des devoirs professionnels des architectes. Ces textes sont consultables sur [Légifrance](https://www.legifrance.gouv.fr).
+- **Titre professionnel** : architecte, titre obtenu en France
+- **Inscription** : société d'architecture inscrite au tableau de l'Ordre des architectes d'Île-de-France, numéro national S21968
+- **Architecte associé** : Boris Rybaltchenko
+- **Règles professionnelles** : loi n° 77-2 du 3 janvier 1977 sur l'architecture et code de déontologie des architectes (décret n° 80-217 du 20 mars 1980, modifié par le décret n° 2026-568 du 26 juin 2026), consultables sur [Légifrance](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000519770)
 
 ## Assurance professionnelle
 
