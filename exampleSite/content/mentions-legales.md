@@ -1,5 +1,6 @@
 ---
 title: "Mentions légales"
+type: "mentions"
 url: "/mentions-legales/"
 menu:
   main:
