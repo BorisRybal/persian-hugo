@@ -2,10 +2,6 @@
 title: "Mentions légales"
 type: "mentions"
 url: "/mentions-legales/"
-menu:
-  main:
-    name: "Mentions légales"
-    weight: 90
 ---
 
 ## Éditeur du site
